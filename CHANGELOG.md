@@ -61,3 +61,11 @@ section and links the pull request.
   schedule, charging limit and EV charging needs messages, one package
   each, with `NewRequest` and `NewResponse`, and the rules of their fields
   ([#8](https://github.com/aasanchez/ocpp201messages/pull/8)).
+- Messages ClearDisplayMessage, FirmwareStatusNotification,
+  GetDisplayMessages, NotifyDisplayMessages, PublishFirmware,
+  PublishFirmwareStatusNotification, SetDisplayMessage, UnpublishFirmware
+  and UpdateFirmware (Part 2, Messages, sections 1.8, 1.15, 1.21, 1.35,
+  1.41, 1.42, 1.52, 1.63 and 1.64): the firmware update, firmware
+  publication and display message messages, one package each, with
+  `NewRequest` and `NewResponse`, and the rules of their fields
+  ([#9](https://github.com/aasanchez/ocpp201messages/pull/9)).
