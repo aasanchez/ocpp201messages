@@ -12,7 +12,7 @@ Protocol (OCPP) 2.0.1** specification, Edition 4, Part 2, section 1
 Messages, with the errata sheet 2026-09. Every field uses the types of
 [`ocpp201types`](https://github.com/aasanchez/ocpp201types).
 
-> **Status:** In development, with no release yet. 8 of the 64 messages
+> **Status:** In development, with no release yet. 26 of the 64 messages
 > are done. [Spec Coverage](#spec-coverage) lists the 64 messages, the pull
 > request that adds each group and its status.
 
@@ -141,37 +141,37 @@ adds the message, and the status says whether it is done.
 | ClearChargingProfile | 1.7 | `clearchargingprofile` | Smart charging | Planned |
 | ClearDisplayMessage | 1.8 | `cleardisplaymessage` | Firmware and display | Planned |
 | ClearedChargingLimit | 1.9 | `clearedcharginglimit` | Smart charging | Planned |
-| ClearVariableMonitoring | 1.10 | `clearvariablemonitoring` | Provisioning | Planned |
+| ClearVariableMonitoring | 1.10 | `clearvariablemonitoring` | Provisioning | Done |
 | CostUpdated | 1.11 | `costupdated` | Transactions | Planned |
-| CustomerInformation | 1.12 | `customerinformation` | Provisioning | Planned |
+| CustomerInformation | 1.12 | `customerinformation` | Provisioning | Done |
 | DataTransfer | 1.13 | `datatransfer` | Core | Done |
 | DeleteCertificate | 1.14 | `deletecertificate` | Security | Planned |
 | FirmwareStatusNotification | 1.15 | `firmwarestatusnotification` | Firmware and display | Planned |
 | Get15118EVCertificate | 1.16 | `get15118evcertificate` | Security | Planned |
-| GetBaseReport | 1.17 | `getbasereport` | Provisioning | Planned |
+| GetBaseReport | 1.17 | `getbasereport` | Provisioning | Done |
 | GetCertificateStatus | 1.18 | `getcertificatestatus` | Security | Planned |
 | GetChargingProfiles | 1.19 | `getchargingprofiles` | Smart charging | Planned |
 | GetCompositeSchedule | 1.20 | `getcompositeschedule` | Smart charging | Planned |
 | GetDisplayMessages | 1.21 | `getdisplaymessages` | Firmware and display | Planned |
 | GetInstalledCertificateIds | 1.22 | `getinstalledcertificateids` | Security | Planned |
 | GetLocalListVersion | 1.23 | `getlocallistversion` | Core | Done |
-| GetLog | 1.24 | `getlog` | Provisioning | Planned |
-| GetMonitoringReport | 1.25 | `getmonitoringreport` | Provisioning | Planned |
-| GetReport | 1.26 | `getreport` | Provisioning | Planned |
+| GetLog | 1.24 | `getlog` | Provisioning | Done |
+| GetMonitoringReport | 1.25 | `getmonitoringreport` | Provisioning | Done |
+| GetReport | 1.26 | `getreport` | Provisioning | Done |
 | GetTransactionStatus | 1.27 | `gettransactionstatus` | Transactions | Planned |
-| GetVariables | 1.28 | `getvariables` | Provisioning | Planned |
+| GetVariables | 1.28 | `getvariables` | Provisioning | Done |
 | Heartbeat | 1.29 | `heartbeat` | Core | Done |
 | InstallCertificate | 1.30 | `installcertificate` | Security | Planned |
-| LogStatusNotification | 1.31 | `logstatusnotification` | Provisioning | Planned |
+| LogStatusNotification | 1.31 | `logstatusnotification` | Provisioning | Done |
 | MeterValues | 1.32 | `metervalues` | Transactions | Planned |
 | NotifyChargingLimit | 1.33 | `notifycharginglimit` | Smart charging | Planned |
-| NotifyCustomerInformation | 1.34 | `notifycustomerinformation` | Provisioning | Planned |
+| NotifyCustomerInformation | 1.34 | `notifycustomerinformation` | Provisioning | Done |
 | NotifyDisplayMessages | 1.35 | `notifydisplaymessages` | Firmware and display | Planned |
 | NotifyEVChargingNeeds | 1.36 | `notifyevchargingneeds` | Smart charging | Planned |
 | NotifyEVChargingSchedule | 1.37 | `notifyevchargingschedule` | Smart charging | Planned |
-| NotifyEvent | 1.38 | `notifyevent` | Provisioning | Planned |
-| NotifyMonitoringReport | 1.39 | `notifymonitoringreport` | Provisioning | Planned |
-| NotifyReport | 1.40 | `notifyreport` | Provisioning | Planned |
+| NotifyEvent | 1.38 | `notifyevent` | Provisioning | Done |
+| NotifyMonitoringReport | 1.39 | `notifymonitoringreport` | Provisioning | Done |
+| NotifyReport | 1.40 | `notifyreport` | Provisioning | Done |
 | PublishFirmware | 1.41 | `publishfirmware` | Firmware and display | Planned |
 | PublishFirmwareStatusNotification | 1.42 | `publishfirmwarestatusnotification` | Firmware and display | Planned |
 | ReportChargingProfiles | 1.43 | `reportchargingprofiles` | Smart charging | Planned |
@@ -179,16 +179,16 @@ adds the message, and the status says whether it is done.
 | RequestStopTransaction | 1.45 | `requeststoptransaction` | Transactions | Planned |
 | ReservationStatusUpdate | 1.46 | `reservationstatusupdate` | Transactions | Planned |
 | ReserveNow | 1.47 | `reservenow` | Transactions | Planned |
-| Reset | 1.48 | `reset` | Provisioning | Planned |
+| Reset | 1.48 | `reset` | Provisioning | Done |
 | SecurityEventNotification | 1.49 | `securityeventnotification` | Security | Planned |
 | SendLocalList | 1.50 | `sendlocallist` | Core | Done |
 | SetChargingProfile | 1.51 | `setchargingprofile` | Smart charging | Planned |
 | SetDisplayMessage | 1.52 | `setdisplaymessage` | Firmware and display | Planned |
-| SetMonitoringBase | 1.53 | `setmonitoringbase` | Provisioning | Planned |
-| SetMonitoringLevel | 1.54 | `setmonitoringlevel` | Provisioning | Planned |
-| SetNetworkProfile | 1.55 | `setnetworkprofile` | Provisioning | Planned |
-| SetVariableMonitoring | 1.56 | `setvariablemonitoring` | Provisioning | Planned |
-| SetVariables | 1.57 | `setvariables` | Provisioning | Planned |
+| SetMonitoringBase | 1.53 | `setmonitoringbase` | Provisioning | Done |
+| SetMonitoringLevel | 1.54 | `setmonitoringlevel` | Provisioning | Done |
+| SetNetworkProfile | 1.55 | `setnetworkprofile` | Provisioning | Done |
+| SetVariableMonitoring | 1.56 | `setvariablemonitoring` | Provisioning | Done |
+| SetVariables | 1.57 | `setvariables` | Provisioning | Done |
 | SignCertificate | 1.58 | `signcertificate` | Security | Planned |
 | StatusNotification | 1.59 | `statusnotification` | Core | Done |
 | TransactionEvent | 1.60 | `transactionevent` | Transactions | Planned |

@@ -26,3 +26,14 @@ section and links the pull request.
   local list messages, one package each, with `NewRequest` and
   `NewResponse`, and the rules of their fields
   ([#4](https://github.com/aasanchez/ocpp201messages/pull/4)).
+- Messages ClearVariableMonitoring, CustomerInformation, GetBaseReport,
+  GetLog, GetMonitoringReport, GetReport, GetVariables,
+  LogStatusNotification, NotifyCustomerInformation, NotifyEvent,
+  NotifyMonitoringReport, NotifyReport, Reset, SetMonitoringBase,
+  SetMonitoringLevel, SetNetworkProfile, SetVariableMonitoring and
+  SetVariables (Part 2, Messages, sections 1.10, 1.12, 1.17, 1.24, 1.25,
+  1.26, 1.28, 1.31, 1.34, 1.38, 1.39, 1.40, 1.48, 1.53, 1.54, 1.55, 1.56
+  and 1.57): the device model, report, monitoring, reset, network profile,
+  customer information and log messages, one package each, with
+  `NewRequest` and `NewResponse`, and the rules of their fields
+  ([#5](https://github.com/aasanchez/ocpp201messages/pull/5)).
