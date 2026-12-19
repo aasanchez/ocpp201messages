@@ -53,3 +53,11 @@ section and links the pull request.
   and reservation messages, one package each, with `NewRequest` and
   `NewResponse`, and the rules of their fields
   ([#7](https://github.com/aasanchez/ocpp201messages/pull/7)).
+- Messages ClearChargingProfile, ClearedChargingLimit,
+  GetChargingProfiles, GetCompositeSchedule, NotifyChargingLimit,
+  NotifyEVChargingNeeds, NotifyEVChargingSchedule, ReportChargingProfiles
+  and SetChargingProfile (Part 2, Messages, sections 1.7, 1.9, 1.19, 1.20,
+  1.33, 1.36, 1.37, 1.43 and 1.51): the charging profile, composite
+  schedule, charging limit and EV charging needs messages, one package
+  each, with `NewRequest` and `NewResponse`, and the rules of their fields
+  ([#8](https://github.com/aasanchez/ocpp201messages/pull/8)).
