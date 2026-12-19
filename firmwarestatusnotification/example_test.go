@@ -1,0 +1,43 @@
+package firmwarestatusnotification_test
+
+import (
+	"fmt"
+
+	"github.com/aasanchez/ocpp201messages/firmwarestatusnotification"
+	types "github.com/aasanchez/ocpp201types"
+)
+
+// ExampleNewRequest builds a request with its required fields. Build each field
+// with its constructor in ocpp201types.
+func ExampleNewRequest() {
+	request, err := firmwarestatusnotification.NewRequest(
+		firmwarestatusnotification.RequestFields{
+			Status:     types.FirmwareStatusEnumTypeDownloaded,
+			RequestId:  nil,
+			CustomData: nil,
+		},
+	)
+	if err != nil {
+		fmt.Println(err)
+
+		return
+	}
+
+	fmt.Println("status:", request.Status())
+	// Output:
+	// status: Downloaded
+}
+
+// ExampleNewResponse builds a response with its required fields. Build each
+// field with its constructor in ocpp201types.
+func ExampleNewResponse() {
+	response := firmwarestatusnotification.NewResponse(
+		firmwarestatusnotification.ResponseFields{
+			CustomData: nil,
+		},
+	)
+
+	fmt.Println("customData:", response.CustomData())
+	// Output:
+	// customData: <nil>
+}

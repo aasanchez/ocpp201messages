@@ -12,7 +12,7 @@ Protocol (OCPP) 2.0.1** specification, Edition 4, Part 2, section 1
 Messages, with the errata sheet 2026-09. Every field uses the types of
 [`ocpp201types`](https://github.com/aasanchez/ocpp201types).
 
-> **Status:** In development, with no release yet. 55 of the 64 messages
+> **Status:** In development, with no release yet. 64 of the 64 messages
 > are done. [Spec Coverage](#spec-coverage) lists the 64 messages, the pull
 > request that adds each group and its status.
 
@@ -139,20 +139,20 @@ adds the message, and the status says whether it is done.
 | ChangeAvailability | 1.5 | `changeavailability` | Transactions | Done |
 | ClearCache | 1.6 | `clearcache` | Core | Done |
 | ClearChargingProfile | 1.7 | `clearchargingprofile` | Smart charging | Done |
-| ClearDisplayMessage | 1.8 | `cleardisplaymessage` | Firmware and display | Planned |
+| ClearDisplayMessage | 1.8 | `cleardisplaymessage` | Firmware and display | Done |
 | ClearedChargingLimit | 1.9 | `clearedcharginglimit` | Smart charging | Done |
 | ClearVariableMonitoring | 1.10 | `clearvariablemonitoring` | Provisioning | Done |
 | CostUpdated | 1.11 | `costupdated` | Transactions | Done |
 | CustomerInformation | 1.12 | `customerinformation` | Provisioning | Done |
 | DataTransfer | 1.13 | `datatransfer` | Core | Done |
 | DeleteCertificate | 1.14 | `deletecertificate` | Security | Done |
-| FirmwareStatusNotification | 1.15 | `firmwarestatusnotification` | Firmware and display | Planned |
+| FirmwareStatusNotification | 1.15 | `firmwarestatusnotification` | Firmware and display | Done |
 | Get15118EVCertificate | 1.16 | `get15118evcertificate` | Security | Done |
 | GetBaseReport | 1.17 | `getbasereport` | Provisioning | Done |
 | GetCertificateStatus | 1.18 | `getcertificatestatus` | Security | Done |
 | GetChargingProfiles | 1.19 | `getchargingprofiles` | Smart charging | Done |
 | GetCompositeSchedule | 1.20 | `getcompositeschedule` | Smart charging | Done |
-| GetDisplayMessages | 1.21 | `getdisplaymessages` | Firmware and display | Planned |
+| GetDisplayMessages | 1.21 | `getdisplaymessages` | Firmware and display | Done |
 | GetInstalledCertificateIds | 1.22 | `getinstalledcertificateids` | Security | Done |
 | GetLocalListVersion | 1.23 | `getlocallistversion` | Core | Done |
 | GetLog | 1.24 | `getlog` | Provisioning | Done |
@@ -166,14 +166,14 @@ adds the message, and the status says whether it is done.
 | MeterValues | 1.32 | `metervalues` | Transactions | Done |
 | NotifyChargingLimit | 1.33 | `notifycharginglimit` | Smart charging | Done |
 | NotifyCustomerInformation | 1.34 | `notifycustomerinformation` | Provisioning | Done |
-| NotifyDisplayMessages | 1.35 | `notifydisplaymessages` | Firmware and display | Planned |
+| NotifyDisplayMessages | 1.35 | `notifydisplaymessages` | Firmware and display | Done |
 | NotifyEVChargingNeeds | 1.36 | `notifyevchargingneeds` | Smart charging | Done |
 | NotifyEVChargingSchedule | 1.37 | `notifyevchargingschedule` | Smart charging | Done |
 | NotifyEvent | 1.38 | `notifyevent` | Provisioning | Done |
 | NotifyMonitoringReport | 1.39 | `notifymonitoringreport` | Provisioning | Done |
 | NotifyReport | 1.40 | `notifyreport` | Provisioning | Done |
-| PublishFirmware | 1.41 | `publishfirmware` | Firmware and display | Planned |
-| PublishFirmwareStatusNotification | 1.42 | `publishfirmwarestatusnotification` | Firmware and display | Planned |
+| PublishFirmware | 1.41 | `publishfirmware` | Firmware and display | Done |
+| PublishFirmwareStatusNotification | 1.42 | `publishfirmwarestatusnotification` | Firmware and display | Done |
 | ReportChargingProfiles | 1.43 | `reportchargingprofiles` | Smart charging | Done |
 | RequestStartTransaction | 1.44 | `requeststarttransaction` | Transactions | Done |
 | RequestStopTransaction | 1.45 | `requeststoptransaction` | Transactions | Done |
@@ -183,7 +183,7 @@ adds the message, and the status says whether it is done.
 | SecurityEventNotification | 1.49 | `securityeventnotification` | Security | Done |
 | SendLocalList | 1.50 | `sendlocallist` | Core | Done |
 | SetChargingProfile | 1.51 | `setchargingprofile` | Smart charging | Done |
-| SetDisplayMessage | 1.52 | `setdisplaymessage` | Firmware and display | Planned |
+| SetDisplayMessage | 1.52 | `setdisplaymessage` | Firmware and display | Done |
 | SetMonitoringBase | 1.53 | `setmonitoringbase` | Provisioning | Done |
 | SetMonitoringLevel | 1.54 | `setmonitoringlevel` | Provisioning | Done |
 | SetNetworkProfile | 1.55 | `setnetworkprofile` | Provisioning | Done |
@@ -194,8 +194,8 @@ adds the message, and the status says whether it is done.
 | TransactionEvent | 1.60 | `transactionevent` | Transactions | Done |
 | TriggerMessage | 1.61 | `triggermessage` | Transactions | Done |
 | UnlockConnector | 1.62 | `unlockconnector` | Transactions | Done |
-| UnpublishFirmware | 1.63 | `unpublishfirmware` | Firmware and display | Planned |
-| UpdateFirmware | 1.64 | `updatefirmware` | Firmware and display | Planned |
+| UnpublishFirmware | 1.63 | `unpublishfirmware` | Firmware and display | Done |
+| UpdateFirmware | 1.64 | `updatefirmware` | Firmware and display | Done |
 
 ## Development
 
