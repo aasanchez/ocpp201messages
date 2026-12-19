@@ -69,3 +69,12 @@ section and links the pull request.
   publication and display message messages, one package each, with
   `NewRequest` and `NewResponse`, and the rules of their fields
   ([#9](https://github.com/aasanchez/ocpp201messages/pull/9)).
+
+### Tests
+
+- Schema conformance tests check every message against the 128 official
+  JSON schemas of Part 3 (2020-03-31), copied into `testdata/schemas/`: the
+  messages, the field names, the Go type of each field, optional fields as
+  pointers, and the cardinality and bounds that each field godoc states.
+  They found no difference
+  ([#10](https://github.com/aasanchez/ocpp201messages/pull/10)).
