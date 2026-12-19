@@ -1,0 +1,97 @@
+package signcertificate
+
+import (
+	"errors"
+
+	"github.com/aasanchez/ocpp201messages/internal/check"
+	"github.com/aasanchez/ocpp201messages/internal/clone"
+	types "github.com/aasanchez/ocpp201types"
+)
+
+// RequestFields holds the fields of a SignCertificateRequest message (section
+// 1.58.1). Build each field with its constructor in ocpp201types. Set an
+// optional field to nil to leave it absent.
+type RequestFields struct {
+	// Csr is csr, string[0..5500], 1..1. Spec: "Required. The Charging Station
+	// SHALL send the public key in form of a Certificate Signing Request (CSR)
+	// as described in RFC 2986 [22] and then PEM encoded, using the
+	// SignCertificateRequest message."
+	Csr types.String5500
+	// CertificateType is certificateType,
+	// [types.CertificateSigningUseEnumType], 0..1. Spec: "Optional. Indicates
+	// the type of certificate that is to be signed. When omitted the
+	// certificate is to be used for both the 15118 connection (if implemented)
+	// and the Charging Station to CSMS connection."
+	CertificateType *types.CertificateSigningUseEnumType
+	// CustomData is customData, [types.CustomDataType], 0..1. Part 2 leaves it
+	// out of the field tables, but "A CustomData element exists as an optional
+	// element in the JSON schemas of all types" (Part 2, DataTransfer, section
+	// 1).
+	CustomData *types.CustomDataType
+}
+
+// Request is the OCPP 2.0.1 SignCertificateRequest message. Spec: "Sent by the
+// Charging Station to the CSMS to request that the Certificate Authority signs
+// the public key into a certificate."
+//
+// Fields: csr (string[0..5500], 1..1), certificateType
+// ([types.CertificateSigningUseEnumType], 0..1), customData
+// ([types.CustomDataType], 0..1).
+//
+// Spec: OCPP 2.0.1 Edition 4, Part 2, Messages, section 1.58.1
+// SignCertificateRequest.
+type Request struct {
+	csr             types.String5500
+	certificateType *types.CertificateSigningUseEnumType
+	customData      *types.CustomDataType
+}
+
+// NewRequest returns the SignCertificateRequest message with the given fields.
+// It returns an error that joins one [*types.ValidationError] for each rule
+// that fails (see [types.ValidationErrors]), and then the zero Request. Each
+// Field is the path of the field in the message. The rules:
+//   - certificateType: a value of [types.CertificateSigningUseEnumType]
+//     (section 3.9).
+//
+// Each field type checks its own rules in its constructor in ocpp201types;
+// NewRequest does not check them again.
+func NewRequest(fields RequestFields) (Request, error) {
+	err := errors.Join(
+		check.OptionalEnum(
+			"certificateType",
+			"CertificateSigningUseEnumType",
+			fields.CertificateType,
+			"Enumerations 3.9",
+		),
+	)
+	if err != nil {
+		return Request{}, err
+	}
+
+	return Request{
+		csr:             fields.Csr,
+		certificateType: clone.Pointer(fields.CertificateType),
+		customData:      clone.Pointer(fields.CustomData),
+	}, nil
+}
+
+// Csr returns csr (section 1.58.1): "The Charging Station SHALL send the public
+// key in form of a Certificate Signing Request (CSR) as described in RFC 2986
+// [22] and then PEM encoded, using the SignCertificateRequest message."
+func (r Request) Csr() types.String5500 {
+	return r.csr
+}
+
+// CertificateType returns a copy of certificateType (section 1.58.1), or nil if
+// the field is absent: "Indicates the type of certificate that is to be signed.
+// When omitted the certificate is to be used for both the 15118 connection (if
+// implemented) and the Charging Station to CSMS connection."
+func (r Request) CertificateType() *types.CertificateSigningUseEnumType {
+	return clone.Pointer(r.certificateType)
+}
+
+// CustomData returns a copy of customData (Part 3, JSON schema), or nil if the
+// field is absent.
+func (r Request) CustomData() *types.CustomDataType {
+	return clone.Pointer(r.customData)
+}
