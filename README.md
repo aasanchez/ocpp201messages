@@ -12,7 +12,7 @@ Protocol (OCPP) 2.0.1** specification, Edition 4, Part 2, section 1
 Messages, with the errata sheet 2026-09. Every field uses the types of
 [`ocpp201types`](https://github.com/aasanchez/ocpp201types).
 
-> **Status:** In development, with no release yet. 34 of the 64 messages
+> **Status:** In development, with no release yet. 46 of the 64 messages
 > are done. [Spec Coverage](#spec-coverage) lists the 64 messages, the pull
 > request that adds each group and its status.
 
@@ -134,15 +134,15 @@ adds the message, and the status says whether it is done.
 |---|---|---|---|---|
 | Authorize | 1.1 | `authorize` | Core | Done |
 | BootNotification | 1.2 | `bootnotification` | Core | Done |
-| CancelReservation | 1.3 | `cancelreservation` | Transactions | Planned |
+| CancelReservation | 1.3 | `cancelreservation` | Transactions | Done |
 | CertificateSigned | 1.4 | `certificatesigned` | Security | Done |
-| ChangeAvailability | 1.5 | `changeavailability` | Transactions | Planned |
+| ChangeAvailability | 1.5 | `changeavailability` | Transactions | Done |
 | ClearCache | 1.6 | `clearcache` | Core | Done |
 | ClearChargingProfile | 1.7 | `clearchargingprofile` | Smart charging | Planned |
 | ClearDisplayMessage | 1.8 | `cleardisplaymessage` | Firmware and display | Planned |
 | ClearedChargingLimit | 1.9 | `clearedcharginglimit` | Smart charging | Planned |
 | ClearVariableMonitoring | 1.10 | `clearvariablemonitoring` | Provisioning | Done |
-| CostUpdated | 1.11 | `costupdated` | Transactions | Planned |
+| CostUpdated | 1.11 | `costupdated` | Transactions | Done |
 | CustomerInformation | 1.12 | `customerinformation` | Provisioning | Done |
 | DataTransfer | 1.13 | `datatransfer` | Core | Done |
 | DeleteCertificate | 1.14 | `deletecertificate` | Security | Done |
@@ -158,12 +158,12 @@ adds the message, and the status says whether it is done.
 | GetLog | 1.24 | `getlog` | Provisioning | Done |
 | GetMonitoringReport | 1.25 | `getmonitoringreport` | Provisioning | Done |
 | GetReport | 1.26 | `getreport` | Provisioning | Done |
-| GetTransactionStatus | 1.27 | `gettransactionstatus` | Transactions | Planned |
+| GetTransactionStatus | 1.27 | `gettransactionstatus` | Transactions | Done |
 | GetVariables | 1.28 | `getvariables` | Provisioning | Done |
 | Heartbeat | 1.29 | `heartbeat` | Core | Done |
 | InstallCertificate | 1.30 | `installcertificate` | Security | Done |
 | LogStatusNotification | 1.31 | `logstatusnotification` | Provisioning | Done |
-| MeterValues | 1.32 | `metervalues` | Transactions | Planned |
+| MeterValues | 1.32 | `metervalues` | Transactions | Done |
 | NotifyChargingLimit | 1.33 | `notifycharginglimit` | Smart charging | Planned |
 | NotifyCustomerInformation | 1.34 | `notifycustomerinformation` | Provisioning | Done |
 | NotifyDisplayMessages | 1.35 | `notifydisplaymessages` | Firmware and display | Planned |
@@ -175,10 +175,10 @@ adds the message, and the status says whether it is done.
 | PublishFirmware | 1.41 | `publishfirmware` | Firmware and display | Planned |
 | PublishFirmwareStatusNotification | 1.42 | `publishfirmwarestatusnotification` | Firmware and display | Planned |
 | ReportChargingProfiles | 1.43 | `reportchargingprofiles` | Smart charging | Planned |
-| RequestStartTransaction | 1.44 | `requeststarttransaction` | Transactions | Planned |
-| RequestStopTransaction | 1.45 | `requeststoptransaction` | Transactions | Planned |
-| ReservationStatusUpdate | 1.46 | `reservationstatusupdate` | Transactions | Planned |
-| ReserveNow | 1.47 | `reservenow` | Transactions | Planned |
+| RequestStartTransaction | 1.44 | `requeststarttransaction` | Transactions | Done |
+| RequestStopTransaction | 1.45 | `requeststoptransaction` | Transactions | Done |
+| ReservationStatusUpdate | 1.46 | `reservationstatusupdate` | Transactions | Done |
+| ReserveNow | 1.47 | `reservenow` | Transactions | Done |
 | Reset | 1.48 | `reset` | Provisioning | Done |
 | SecurityEventNotification | 1.49 | `securityeventnotification` | Security | Done |
 | SendLocalList | 1.50 | `sendlocallist` | Core | Done |
@@ -191,9 +191,9 @@ adds the message, and the status says whether it is done.
 | SetVariables | 1.57 | `setvariables` | Provisioning | Done |
 | SignCertificate | 1.58 | `signcertificate` | Security | Done |
 | StatusNotification | 1.59 | `statusnotification` | Core | Done |
-| TransactionEvent | 1.60 | `transactionevent` | Transactions | Planned |
-| TriggerMessage | 1.61 | `triggermessage` | Transactions | Planned |
-| UnlockConnector | 1.62 | `unlockconnector` | Transactions | Planned |
+| TransactionEvent | 1.60 | `transactionevent` | Transactions | Done |
+| TriggerMessage | 1.61 | `triggermessage` | Transactions | Done |
+| UnlockConnector | 1.62 | `unlockconnector` | Transactions | Done |
 | UnpublishFirmware | 1.63 | `unpublishfirmware` | Firmware and display | Planned |
 | UpdateFirmware | 1.64 | `updatefirmware` | Firmware and display | Planned |
 
