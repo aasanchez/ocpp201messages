@@ -1,0 +1,53 @@
+package signcertificate_test
+
+import (
+	"fmt"
+
+	"github.com/aasanchez/ocpp201messages/signcertificate"
+	types "github.com/aasanchez/ocpp201types"
+)
+
+// ExampleNewRequest builds a request with its required fields. Build each field
+// with its constructor in ocpp201types.
+func ExampleNewRequest() {
+	csr, err := types.NewString5500("example")
+	if err != nil {
+		fmt.Println(err)
+
+		return
+	}
+
+	request, err := signcertificate.NewRequest(signcertificate.RequestFields{
+		Csr:             csr,
+		CertificateType: nil,
+		CustomData:      nil,
+	})
+	if err != nil {
+		fmt.Println(err)
+
+		return
+	}
+
+	fmt.Println("csr:", request.Csr())
+	// Output:
+	// csr: example
+}
+
+// ExampleNewResponse builds a response with its required fields. Build each
+// field with its constructor in ocpp201types.
+func ExampleNewResponse() {
+	response, err := signcertificate.NewResponse(signcertificate.ResponseFields{
+		Status:     types.GenericStatusEnumTypeAccepted,
+		StatusInfo: nil,
+		CustomData: nil,
+	})
+	if err != nil {
+		fmt.Println(err)
+
+		return
+	}
+
+	fmt.Println("status:", response.Status())
+	// Output:
+	// status: Accepted
+}

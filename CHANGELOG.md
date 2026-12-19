@@ -37,3 +37,10 @@ section and links the pull request.
   customer information and log messages, one package each, with
   `NewRequest` and `NewResponse`, and the rules of their fields
   ([#5](https://github.com/aasanchez/ocpp201messages/pull/5)).
+- Messages CertificateSigned, DeleteCertificate, Get15118EVCertificate,
+  GetCertificateStatus, GetInstalledCertificateIds, InstallCertificate,
+  SecurityEventNotification and SignCertificate (Part 2, Messages,
+  sections 1.4, 1.14, 1.16, 1.18, 1.22, 1.30, 1.49 and 1.58): the
+  certificate and security event messages, one package each, with
+  `NewRequest` and `NewResponse`, and the rules of their fields
+  ([#6](https://github.com/aasanchez/ocpp201messages/pull/6)).

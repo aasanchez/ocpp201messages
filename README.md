@@ -12,7 +12,7 @@ Protocol (OCPP) 2.0.1** specification, Edition 4, Part 2, section 1
 Messages, with the errata sheet 2026-09. Every field uses the types of
 [`ocpp201types`](https://github.com/aasanchez/ocpp201types).
 
-> **Status:** In development, with no release yet. 26 of the 64 messages
+> **Status:** In development, with no release yet. 34 of the 64 messages
 > are done. [Spec Coverage](#spec-coverage) lists the 64 messages, the pull
 > request that adds each group and its status.
 
@@ -135,7 +135,7 @@ adds the message, and the status says whether it is done.
 | Authorize | 1.1 | `authorize` | Core | Done |
 | BootNotification | 1.2 | `bootnotification` | Core | Done |
 | CancelReservation | 1.3 | `cancelreservation` | Transactions | Planned |
-| CertificateSigned | 1.4 | `certificatesigned` | Security | Planned |
+| CertificateSigned | 1.4 | `certificatesigned` | Security | Done |
 | ChangeAvailability | 1.5 | `changeavailability` | Transactions | Planned |
 | ClearCache | 1.6 | `clearcache` | Core | Done |
 | ClearChargingProfile | 1.7 | `clearchargingprofile` | Smart charging | Planned |
@@ -145,15 +145,15 @@ adds the message, and the status says whether it is done.
 | CostUpdated | 1.11 | `costupdated` | Transactions | Planned |
 | CustomerInformation | 1.12 | `customerinformation` | Provisioning | Done |
 | DataTransfer | 1.13 | `datatransfer` | Core | Done |
-| DeleteCertificate | 1.14 | `deletecertificate` | Security | Planned |
+| DeleteCertificate | 1.14 | `deletecertificate` | Security | Done |
 | FirmwareStatusNotification | 1.15 | `firmwarestatusnotification` | Firmware and display | Planned |
-| Get15118EVCertificate | 1.16 | `get15118evcertificate` | Security | Planned |
+| Get15118EVCertificate | 1.16 | `get15118evcertificate` | Security | Done |
 | GetBaseReport | 1.17 | `getbasereport` | Provisioning | Done |
-| GetCertificateStatus | 1.18 | `getcertificatestatus` | Security | Planned |
+| GetCertificateStatus | 1.18 | `getcertificatestatus` | Security | Done |
 | GetChargingProfiles | 1.19 | `getchargingprofiles` | Smart charging | Planned |
 | GetCompositeSchedule | 1.20 | `getcompositeschedule` | Smart charging | Planned |
 | GetDisplayMessages | 1.21 | `getdisplaymessages` | Firmware and display | Planned |
-| GetInstalledCertificateIds | 1.22 | `getinstalledcertificateids` | Security | Planned |
+| GetInstalledCertificateIds | 1.22 | `getinstalledcertificateids` | Security | Done |
 | GetLocalListVersion | 1.23 | `getlocallistversion` | Core | Done |
 | GetLog | 1.24 | `getlog` | Provisioning | Done |
 | GetMonitoringReport | 1.25 | `getmonitoringreport` | Provisioning | Done |
@@ -161,7 +161,7 @@ adds the message, and the status says whether it is done.
 | GetTransactionStatus | 1.27 | `gettransactionstatus` | Transactions | Planned |
 | GetVariables | 1.28 | `getvariables` | Provisioning | Done |
 | Heartbeat | 1.29 | `heartbeat` | Core | Done |
-| InstallCertificate | 1.30 | `installcertificate` | Security | Planned |
+| InstallCertificate | 1.30 | `installcertificate` | Security | Done |
 | LogStatusNotification | 1.31 | `logstatusnotification` | Provisioning | Done |
 | MeterValues | 1.32 | `metervalues` | Transactions | Planned |
 | NotifyChargingLimit | 1.33 | `notifycharginglimit` | Smart charging | Planned |
@@ -180,7 +180,7 @@ adds the message, and the status says whether it is done.
 | ReservationStatusUpdate | 1.46 | `reservationstatusupdate` | Transactions | Planned |
 | ReserveNow | 1.47 | `reservenow` | Transactions | Planned |
 | Reset | 1.48 | `reset` | Provisioning | Done |
-| SecurityEventNotification | 1.49 | `securityeventnotification` | Security | Planned |
+| SecurityEventNotification | 1.49 | `securityeventnotification` | Security | Done |
 | SendLocalList | 1.50 | `sendlocallist` | Core | Done |
 | SetChargingProfile | 1.51 | `setchargingprofile` | Smart charging | Planned |
 | SetDisplayMessage | 1.52 | `setdisplaymessage` | Firmware and display | Planned |
@@ -189,7 +189,7 @@ adds the message, and the status says whether it is done.
 | SetNetworkProfile | 1.55 | `setnetworkprofile` | Provisioning | Done |
 | SetVariableMonitoring | 1.56 | `setvariablemonitoring` | Provisioning | Done |
 | SetVariables | 1.57 | `setvariables` | Provisioning | Done |
-| SignCertificate | 1.58 | `signcertificate` | Security | Planned |
+| SignCertificate | 1.58 | `signcertificate` | Security | Done |
 | StatusNotification | 1.59 | `statusnotification` | Core | Done |
 | TransactionEvent | 1.60 | `transactionevent` | Transactions | Planned |
 | TriggerMessage | 1.61 | `triggermessage` | Transactions | Planned |
