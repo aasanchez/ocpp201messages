@@ -44,3 +44,12 @@ section and links the pull request.
   certificate and security event messages, one package each, with
   `NewRequest` and `NewResponse`, and the rules of their fields
   ([#6](https://github.com/aasanchez/ocpp201messages/pull/6)).
+- Messages CancelReservation, ChangeAvailability, CostUpdated,
+  GetTransactionStatus, MeterValues, RequestStartTransaction,
+  RequestStopTransaction, ReservationStatusUpdate, ReserveNow,
+  TransactionEvent, TriggerMessage and UnlockConnector (Part 2, Messages,
+  sections 1.3, 1.5, 1.11, 1.27, 1.32, 1.44, 1.45, 1.46, 1.47, 1.60, 1.61
+  and 1.62): the transaction, metering, cost, remote control, availability
+  and reservation messages, one package each, with `NewRequest` and
+  `NewResponse`, and the rules of their fields
+  ([#7](https://github.com/aasanchez/ocpp201messages/pull/7)).
