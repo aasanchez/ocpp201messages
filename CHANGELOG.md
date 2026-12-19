@@ -16,3 +16,13 @@ the message or function, says what changed, cites the OCPP 2.0.1 Edition 4
 section and links the pull request.
 
 ## [Unreleased]
+
+### Features
+
+- Messages Authorize, BootNotification, ClearCache, DataTransfer,
+  GetLocalListVersion, Heartbeat, SendLocalList and StatusNotification
+  (Part 2, Messages, sections 1.1, 1.2, 1.6, 1.13, 1.23, 1.29, 1.50 and
+  1.59): the authorization, boot, heartbeat, status, data transfer and
+  local list messages, one package each, with `NewRequest` and
+  `NewResponse`, and the rules of their fields
+  ([#4](https://github.com/aasanchez/ocpp201messages/pull/4)).

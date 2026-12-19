@@ -12,7 +12,7 @@ Protocol (OCPP) 2.0.1** specification, Edition 4, Part 2, section 1
 Messages, with the errata sheet 2026-09. Every field uses the types of
 [`ocpp201types`](https://github.com/aasanchez/ocpp201types).
 
-> **Status:** In development, with no release yet. 0 of the 64 messages
+> **Status:** In development, with no release yet. 8 of the 64 messages
 > are done. [Spec Coverage](#spec-coverage) lists the 64 messages, the pull
 > request that adds each group and its status.
 
@@ -70,7 +70,7 @@ a `RequestFields` struct, and its Response with `NewResponse` and a
 does not have the field. Read each field with its accessor, named as in the
 spec.
 
-This is the planned API of AuthorizeRequest (section 1.1):
+For example, AuthorizeRequest (section 1.1.1):
 
 ```go
 import (
@@ -132,19 +132,19 @@ adds the message, and the status says whether it is done.
 
 | Message | Section | Package | Group | Status |
 |---|---|---|---|---|
-| Authorize | 1.1 | `authorize` | Core | Planned |
-| BootNotification | 1.2 | `bootnotification` | Core | Planned |
+| Authorize | 1.1 | `authorize` | Core | Done |
+| BootNotification | 1.2 | `bootnotification` | Core | Done |
 | CancelReservation | 1.3 | `cancelreservation` | Transactions | Planned |
 | CertificateSigned | 1.4 | `certificatesigned` | Security | Planned |
 | ChangeAvailability | 1.5 | `changeavailability` | Transactions | Planned |
-| ClearCache | 1.6 | `clearcache` | Core | Planned |
+| ClearCache | 1.6 | `clearcache` | Core | Done |
 | ClearChargingProfile | 1.7 | `clearchargingprofile` | Smart charging | Planned |
 | ClearDisplayMessage | 1.8 | `cleardisplaymessage` | Firmware and display | Planned |
 | ClearedChargingLimit | 1.9 | `clearedcharginglimit` | Smart charging | Planned |
 | ClearVariableMonitoring | 1.10 | `clearvariablemonitoring` | Provisioning | Planned |
 | CostUpdated | 1.11 | `costupdated` | Transactions | Planned |
 | CustomerInformation | 1.12 | `customerinformation` | Provisioning | Planned |
-| DataTransfer | 1.13 | `datatransfer` | Core | Planned |
+| DataTransfer | 1.13 | `datatransfer` | Core | Done |
 | DeleteCertificate | 1.14 | `deletecertificate` | Security | Planned |
 | FirmwareStatusNotification | 1.15 | `firmwarestatusnotification` | Firmware and display | Planned |
 | Get15118EVCertificate | 1.16 | `get15118evcertificate` | Security | Planned |
@@ -154,13 +154,13 @@ adds the message, and the status says whether it is done.
 | GetCompositeSchedule | 1.20 | `getcompositeschedule` | Smart charging | Planned |
 | GetDisplayMessages | 1.21 | `getdisplaymessages` | Firmware and display | Planned |
 | GetInstalledCertificateIds | 1.22 | `getinstalledcertificateids` | Security | Planned |
-| GetLocalListVersion | 1.23 | `getlocallistversion` | Core | Planned |
+| GetLocalListVersion | 1.23 | `getlocallistversion` | Core | Done |
 | GetLog | 1.24 | `getlog` | Provisioning | Planned |
 | GetMonitoringReport | 1.25 | `getmonitoringreport` | Provisioning | Planned |
 | GetReport | 1.26 | `getreport` | Provisioning | Planned |
 | GetTransactionStatus | 1.27 | `gettransactionstatus` | Transactions | Planned |
 | GetVariables | 1.28 | `getvariables` | Provisioning | Planned |
-| Heartbeat | 1.29 | `heartbeat` | Core | Planned |
+| Heartbeat | 1.29 | `heartbeat` | Core | Done |
 | InstallCertificate | 1.30 | `installcertificate` | Security | Planned |
 | LogStatusNotification | 1.31 | `logstatusnotification` | Provisioning | Planned |
 | MeterValues | 1.32 | `metervalues` | Transactions | Planned |
@@ -181,7 +181,7 @@ adds the message, and the status says whether it is done.
 | ReserveNow | 1.47 | `reservenow` | Transactions | Planned |
 | Reset | 1.48 | `reset` | Provisioning | Planned |
 | SecurityEventNotification | 1.49 | `securityeventnotification` | Security | Planned |
-| SendLocalList | 1.50 | `sendlocallist` | Core | Planned |
+| SendLocalList | 1.50 | `sendlocallist` | Core | Done |
 | SetChargingProfile | 1.51 | `setchargingprofile` | Smart charging | Planned |
 | SetDisplayMessage | 1.52 | `setdisplaymessage` | Firmware and display | Planned |
 | SetMonitoringBase | 1.53 | `setmonitoringbase` | Provisioning | Planned |
@@ -190,7 +190,7 @@ adds the message, and the status says whether it is done.
 | SetVariableMonitoring | 1.56 | `setvariablemonitoring` | Provisioning | Planned |
 | SetVariables | 1.57 | `setvariables` | Provisioning | Planned |
 | SignCertificate | 1.58 | `signcertificate` | Security | Planned |
-| StatusNotification | 1.59 | `statusnotification` | Core | Planned |
+| StatusNotification | 1.59 | `statusnotification` | Core | Done |
 | TransactionEvent | 1.60 | `transactionevent` | Transactions | Planned |
 | TriggerMessage | 1.61 | `triggermessage` | Transactions | Planned |
 | UnlockConnector | 1.62 | `unlockconnector` | Transactions | Planned |
