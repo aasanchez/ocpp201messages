@@ -27,8 +27,6 @@ section and links the pull request.
   lack. When the Release workflow has already created the GitHub release,
   the script keeps it instead of failing
   ([#15](https://github.com/evcorehq/ocpp201messages/pull/15)).
-### Build System
-
 - Adopt the testing policy in [docs/testing.md](docs/testing.md). The fuzz,
   race and benchmark suites move from `tests_fuzz/`, `tests_race/` and
   `tests_benchmark/` into the package they test (`fuzz_test.go`,
@@ -42,6 +40,7 @@ section and links the pull request.
   `test-functional`, `test-integration`, `test-coverage-html`,
   `lint-levels`. `make test-all` is gone; `make check test` replaces it.
   No API change.
+  ([#14](https://github.com/evcorehq/ocpp201messages/pull/14))
 
 ## [1.1.0] - 2026-12-20
 
