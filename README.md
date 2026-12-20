@@ -1,16 +1,16 @@
 # ocpp201messages
 
-[![CI](https://github.com/aasanchez/ocpp201messages/actions/workflows/ci.yml/badge.svg)](https://github.com/aasanchez/ocpp201messages/actions/workflows/ci.yml)
-[![Go Reference](https://pkg.go.dev/badge/github.com/aasanchez/ocpp201messages.svg)](https://pkg.go.dev/github.com/aasanchez/ocpp201messages)
-[![Go Report Card](https://goreportcard.com/badge/github.com/aasanchez/ocpp201messages)](https://goreportcard.com/report/github.com/aasanchez/ocpp201messages)
-[![codecov](https://codecov.io/gh/aasanchez/ocpp201messages/branch/main/graph/badge.svg)](https://codecov.io/gh/aasanchez/ocpp201messages)
-[![Go version](https://img.shields.io/github/go-mod/go-version/aasanchez/ocpp201messages?logo=go)](#requirements)
+[![CI](https://github.com/evcorehq/ocpp201messages/actions/workflows/ci.yml/badge.svg)](https://github.com/evcorehq/ocpp201messages/actions/workflows/ci.yml)
+[![Go Reference](https://pkg.go.dev/badge/github.com/evcorehq/ocpp201messages.svg)](https://pkg.go.dev/github.com/evcorehq/ocpp201messages)
+[![Go Report Card](https://goreportcard.com/badge/github.com/evcorehq/ocpp201messages)](https://goreportcard.com/report/github.com/evcorehq/ocpp201messages)
+[![codecov](https://codecov.io/gh/evcorehq/ocpp201messages/branch/main/graph/badge.svg)](https://codecov.io/gh/evcorehq/ocpp201messages)
+[![Go version](https://img.shields.io/github/go-mod/go-version/evcorehq/ocpp201messages?logo=go)](#requirements)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
 Strictly validated Go types for the messages of the **Open Charge Point
 Protocol (OCPP) 2.0.1** specification, Edition 4, Part 2, section 1
 Messages, with the errata sheet 2026-09. Every field uses the types of
-[`ocpp201types`](https://github.com/aasanchez/ocpp201types).
+[`ocpp201types`](https://github.com/evcorehq/ocpp201types).
 
 > **Status:** Stable - v1.0.0. The module has all 64 messages of Part 2,
 > section 1, checked against the official JSON schemas of Part 3.
@@ -28,11 +28,11 @@ only to the library of the part that states it:
 
 | Library | Part of the spec |
 |---|---|
-| [`ocpp201types`](https://github.com/aasanchez/ocpp201types) | OCPP 2.0.1 Part 2: datatypes, enumerations and primitive datatypes |
-| [`ocpp201messages`](https://github.com/aasanchez/ocpp201messages) | OCPP 2.0.1 Part 2: messages and the rules of their fields |
+| [`ocpp201types`](https://github.com/evcorehq/ocpp201types) | OCPP 2.0.1 Part 2: datatypes, enumerations and primitive datatypes |
+| [`ocpp201messages`](https://github.com/evcorehq/ocpp201messages) | OCPP 2.0.1 Part 2: messages and the rules of their fields |
 | OCPP-J 2.0.1 library (not yet started) | OCPP 2.0.1 Part 4: JSON encoding, schemas and `CALLERROR` |
-| [`ocpp21types`](https://github.com/aasanchez/ocpp21types), [`ocpp21messages`](https://github.com/aasanchez/ocpp21messages) | OCPP 2.1 |
-| [`ocpp16types`](https://github.com/aasanchez/ocpp16types), [`ocpp16messages`](https://github.com/aasanchez/ocpp16messages), [`ocpp16j`](https://github.com/aasanchez/ocpp16j) | OCPP 1.6 |
+| [`ocpp21types`](https://github.com/evcorehq/ocpp21types), [`ocpp21messages`](https://github.com/evcorehq/ocpp21messages) | OCPP 2.1 |
+| [`ocpp16types`](https://github.com/evcorehq/ocpp16types), [`ocpp16messages`](https://github.com/evcorehq/ocpp16messages), [`ocpp16j`](https://github.com/evcorehq/ocpp16j) | OCPP 1.6 |
 
 The use cases of Part 2, such as B01.FR.01, describe how a Charging Station
 and a CSMS behave. They are not rules of a message field, so this library
@@ -53,14 +53,17 @@ The package uses only the Go standard library and `ocpp201types`.
 ## Installation
 
 ```bash
-go get github.com/aasanchez/ocpp201messages
+go get github.com/evcorehq/ocpp201messages
 ```
+
+Up to v1.0.0, the module path was `github.com/aasanchez/ocpp201messages`. From
+v1.1.0 it is `github.com/evcorehq/ocpp201messages`; the API is the same.
 
 ## Versioning
 
 The exported API follows [Semantic Versioning](https://semver.org/).
 v1.0.0 is the first stable release. The module path has no
-major-version suffix: it stays `github.com/aasanchez/ocpp201messages`.
+major-version suffix: it stays `github.com/evcorehq/ocpp201messages`.
 
 ## Usage
 
@@ -75,8 +78,8 @@ For example, AuthorizeRequest (section 1.1.1):
 
 ```go
 import (
-    "github.com/aasanchez/ocpp201messages/authorize"
-    types "github.com/aasanchez/ocpp201types"
+    "github.com/evcorehq/ocpp201messages/authorize"
+    types "github.com/evcorehq/ocpp201types"
 )
 
 idToken, err := types.NewIdentifierString36("04A1B2C3")
@@ -321,14 +324,14 @@ For local development, `.vscode/settings.json` configures `gopls` to include
 ## Documentation
 
 The godoc is the main documentation. Read it on
-[pkg.go.dev](https://pkg.go.dev/github.com/aasanchez/ocpp201messages), or run
+[pkg.go.dev](https://pkg.go.dev/github.com/evcorehq/ocpp201messages), or run
 a local pkgsite server with `make pkgsite` and open
-`http://localhost:8080/github.com/aasanchez/ocpp201messages`.
+`http://localhost:8080/github.com/evcorehq/ocpp201messages`.
 
 ## Security
 
 Report a vulnerability in private, with [GitHub private vulnerability
-reporting](https://github.com/aasanchez/ocpp201messages/security). Do not
+reporting](https://github.com/evcorehq/ocpp201messages/security). Do not
 open a public issue for it.
 
 The package checks every message when it is built, and its messages are

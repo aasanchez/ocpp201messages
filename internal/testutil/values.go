@@ -1,6 +1,6 @@
 package testutil
 
-import types "github.com/aasanchez/ocpp201types"
+import types "github.com/evcorehq/ocpp201types"
 
 const (
 	// validInteger is the value of each integer field of a class.

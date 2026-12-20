@@ -6,9 +6,9 @@ import (
 	"slices"
 	"testing"
 
-	"github.com/aasanchez/ocpp201messages/getvariables"
-	"github.com/aasanchez/ocpp201messages/internal/testutil/sample"
-	types "github.com/aasanchez/ocpp201types"
+	"github.com/evcorehq/ocpp201messages/getvariables"
+	"github.com/evcorehq/ocpp201messages/internal/testutil/sample"
+	types "github.com/evcorehq/ocpp201types"
 )
 
 // FuzzGetVariablesRequest fuzzes the rules of getVariableData in

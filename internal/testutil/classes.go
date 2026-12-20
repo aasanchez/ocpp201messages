@@ -1,6 +1,6 @@
 package testutil
 
-import types "github.com/aasanchez/ocpp201types"
+import types "github.com/evcorehq/ocpp201types"
 
 // ACChargingParametersType returns a valid ACChargingParametersType with its
 // required fields.

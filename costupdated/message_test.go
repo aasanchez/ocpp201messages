@@ -3,9 +3,9 @@ package costupdated_test
 import (
 	"testing"
 
-	"github.com/aasanchez/ocpp201messages/costupdated"
-	"github.com/aasanchez/ocpp201messages/internal/testutil"
-	types "github.com/aasanchez/ocpp201types"
+	"github.com/evcorehq/ocpp201messages/costupdated"
+	"github.com/evcorehq/ocpp201messages/internal/testutil"
+	types "github.com/evcorehq/ocpp201types"
 )
 
 // requestAllFields returns RequestFields with every field set: optional fields

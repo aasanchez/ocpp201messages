@@ -5,9 +5,9 @@ package testsfuzz
 import (
 	"testing"
 
-	"github.com/aasanchez/ocpp201messages/changeavailability"
-	"github.com/aasanchez/ocpp201messages/internal/testutil/sample"
-	types "github.com/aasanchez/ocpp201types"
+	"github.com/evcorehq/ocpp201messages/changeavailability"
+	"github.com/evcorehq/ocpp201messages/internal/testutil/sample"
+	types "github.com/evcorehq/ocpp201types"
 )
 
 // FuzzChangeAvailabilityRequest fuzzes the rules of operationalStatus in

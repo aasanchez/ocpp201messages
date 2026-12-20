@@ -5,9 +5,9 @@ package testsfuzz
 import (
 	"testing"
 
-	"github.com/aasanchez/ocpp201messages/getinstalledcertificateids"
-	"github.com/aasanchez/ocpp201messages/internal/testutil/sample"
-	types "github.com/aasanchez/ocpp201types"
+	"github.com/evcorehq/ocpp201messages/getinstalledcertificateids"
+	"github.com/evcorehq/ocpp201messages/internal/testutil/sample"
+	types "github.com/evcorehq/ocpp201types"
 )
 
 // FuzzGetInstalledCertificateIdsRequest fuzzes the rules of certificateType in

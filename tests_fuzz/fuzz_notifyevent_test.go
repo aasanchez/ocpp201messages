@@ -6,9 +6,9 @@ import (
 	"slices"
 	"testing"
 
-	"github.com/aasanchez/ocpp201messages/internal/testutil/sample"
-	"github.com/aasanchez/ocpp201messages/notifyevent"
-	types "github.com/aasanchez/ocpp201types"
+	"github.com/evcorehq/ocpp201messages/internal/testutil/sample"
+	"github.com/evcorehq/ocpp201messages/notifyevent"
+	types "github.com/evcorehq/ocpp201types"
 )
 
 // FuzzNotifyEventRequest fuzzes the rules of seqNo and eventData in

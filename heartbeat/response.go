@@ -1,8 +1,8 @@
 package heartbeat
 
 import (
-	"github.com/aasanchez/ocpp201messages/internal/clone"
-	types "github.com/aasanchez/ocpp201types"
+	"github.com/evcorehq/ocpp201messages/internal/clone"
+	types "github.com/evcorehq/ocpp201types"
 )
 
 // ResponseFields holds the fields of a HeartbeatResponse message (section

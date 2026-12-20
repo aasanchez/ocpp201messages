@@ -3,7 +3,7 @@
 This file lists the changes in each release of `ocpp201messages`. The
 version numbers follow [Semantic Versioning](https://semver.org/). v1.0.0
 is the first release. The module path has no major-version suffix: it
-stays `github.com/aasanchez/ocpp201messages`.
+stays `github.com/evcorehq/ocpp201messages`.
 
 Each release groups its changes the [Conventional
 Changelog](https://github.com/conventional-changelog/conventional-changelog)
@@ -16,6 +16,23 @@ the message or function, says what changed, cites the OCPP 2.0.1 Edition 4
 section and links the pull request.
 
 ## [Unreleased]
+
+## [1.1.0] - 2026-12-20
+
+This release moves the module to the `evcorehq` GitHub organization. It needs
+`ocpp201types` v1.2.0, the first release at its new path. The names and the
+behavior of the API do not change, but the API now uses the `ocpp201types` types
+from their new path.
+
+### Build System
+
+- The module path is now `github.com/evcorehq/ocpp201messages`. It was
+  `github.com/aasanchez/ocpp201messages`. The module now requires
+  `github.com/evcorehq/ocpp201types` v1.2.0. To upgrade, replace the old paths
+  with the new ones in your imports and run `go get
+  github.com/evcorehq/ocpp201messages@v1.1.0`. Versions up to v1.0.0 stay
+  available at the old path.
+  ([#13](https://github.com/evcorehq/ocpp201messages/pull/13))
 
 ## [1.0.0] - 2026-12-19
 
@@ -34,7 +51,7 @@ constructor.
   1.59): the authorization, boot, heartbeat, status, data transfer and
   local list messages, one package each, with `NewRequest` and
   `NewResponse`, and the rules of their fields
-  ([#4](https://github.com/aasanchez/ocpp201messages/pull/4)).
+  ([#4](https://github.com/evcorehq/ocpp201messages/pull/4)).
 - Messages ClearVariableMonitoring, CustomerInformation, GetBaseReport,
   GetLog, GetMonitoringReport, GetReport, GetVariables,
   LogStatusNotification, NotifyCustomerInformation, NotifyEvent,
@@ -45,14 +62,14 @@ constructor.
   and 1.57): the device model, report, monitoring, reset, network profile,
   customer information and log messages, one package each, with
   `NewRequest` and `NewResponse`, and the rules of their fields
-  ([#5](https://github.com/aasanchez/ocpp201messages/pull/5)).
+  ([#5](https://github.com/evcorehq/ocpp201messages/pull/5)).
 - Messages CertificateSigned, DeleteCertificate, Get15118EVCertificate,
   GetCertificateStatus, GetInstalledCertificateIds, InstallCertificate,
   SecurityEventNotification and SignCertificate (Part 2, Messages,
   sections 1.4, 1.14, 1.16, 1.18, 1.22, 1.30, 1.49 and 1.58): the
   certificate and security event messages, one package each, with
   `NewRequest` and `NewResponse`, and the rules of their fields
-  ([#6](https://github.com/aasanchez/ocpp201messages/pull/6)).
+  ([#6](https://github.com/evcorehq/ocpp201messages/pull/6)).
 - Messages CancelReservation, ChangeAvailability, CostUpdated,
   GetTransactionStatus, MeterValues, RequestStartTransaction,
   RequestStopTransaction, ReservationStatusUpdate, ReserveNow,
@@ -61,7 +78,7 @@ constructor.
   and 1.62): the transaction, metering, cost, remote control, availability
   and reservation messages, one package each, with `NewRequest` and
   `NewResponse`, and the rules of their fields
-  ([#7](https://github.com/aasanchez/ocpp201messages/pull/7)).
+  ([#7](https://github.com/evcorehq/ocpp201messages/pull/7)).
 - Messages ClearChargingProfile, ClearedChargingLimit,
   GetChargingProfiles, GetCompositeSchedule, NotifyChargingLimit,
   NotifyEVChargingNeeds, NotifyEVChargingSchedule, ReportChargingProfiles
@@ -69,7 +86,7 @@ constructor.
   1.33, 1.36, 1.37, 1.43 and 1.51): the charging profile, composite
   schedule, charging limit and EV charging needs messages, one package
   each, with `NewRequest` and `NewResponse`, and the rules of their fields
-  ([#8](https://github.com/aasanchez/ocpp201messages/pull/8)).
+  ([#8](https://github.com/evcorehq/ocpp201messages/pull/8)).
 - Messages ClearDisplayMessage, FirmwareStatusNotification,
   GetDisplayMessages, NotifyDisplayMessages, PublishFirmware,
   PublishFirmwareStatusNotification, SetDisplayMessage, UnpublishFirmware
@@ -77,7 +94,7 @@ constructor.
   1.41, 1.42, 1.52, 1.63 and 1.64): the firmware update, firmware
   publication and display message messages, one package each, with
   `NewRequest` and `NewResponse`, and the rules of their fields
-  ([#9](https://github.com/aasanchez/ocpp201messages/pull/9)).
+  ([#9](https://github.com/evcorehq/ocpp201messages/pull/9)).
 
 ### Tests
 
@@ -86,12 +103,13 @@ constructor.
   messages, the field names, the Go type of each field, optional fields as
   pointers, and the cardinality and bounds that each field godoc states.
   They found no difference
-  ([#10](https://github.com/aasanchez/ocpp201messages/pull/10)).
+  ([#10](https://github.com/evcorehq/ocpp201messages/pull/10)).
 - Fuzz, race and benchmark suites for every message: 85 fuzzers of the
   integer rules, list sizes and enumeration fields, a race test and a
   benchmark of each Request and Response, built from the samples of
   `internal/testutil/sample`
-  ([#11](https://github.com/aasanchez/ocpp201messages/pull/11)).
+  ([#11](https://github.com/evcorehq/ocpp201messages/pull/11)).
 
-[Unreleased]: https://github.com/aasanchez/ocpp201messages/compare/v1.0.0...HEAD
-[1.0.0]: https://github.com/aasanchez/ocpp201messages/releases/tag/v1.0.0
+[Unreleased]: https://github.com/evcorehq/ocpp201messages/compare/v1.1.0...HEAD
+[1.1.0]: https://github.com/evcorehq/ocpp201messages/compare/v1.0.0...v1.1.0
+[1.0.0]: https://github.com/evcorehq/ocpp201messages/releases/tag/v1.0.0
