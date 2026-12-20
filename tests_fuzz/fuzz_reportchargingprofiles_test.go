@@ -6,9 +6,9 @@ import (
 	"slices"
 	"testing"
 
-	"github.com/aasanchez/ocpp201messages/internal/testutil/sample"
-	"github.com/aasanchez/ocpp201messages/reportchargingprofiles"
-	types "github.com/aasanchez/ocpp201types"
+	"github.com/evcorehq/ocpp201messages/internal/testutil/sample"
+	"github.com/evcorehq/ocpp201messages/reportchargingprofiles"
+	types "github.com/evcorehq/ocpp201types"
 )
 
 // FuzzReportChargingProfilesRequest fuzzes the rules of chargingLimitSource and

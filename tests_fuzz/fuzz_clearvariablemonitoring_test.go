@@ -6,9 +6,9 @@ import (
 	"slices"
 	"testing"
 
-	"github.com/aasanchez/ocpp201messages/clearvariablemonitoring"
-	"github.com/aasanchez/ocpp201messages/internal/testutil/sample"
-	types "github.com/aasanchez/ocpp201types"
+	"github.com/evcorehq/ocpp201messages/clearvariablemonitoring"
+	"github.com/evcorehq/ocpp201messages/internal/testutil/sample"
+	types "github.com/evcorehq/ocpp201types"
 )
 
 // FuzzClearVariableMonitoringRequest fuzzes the rules of id in

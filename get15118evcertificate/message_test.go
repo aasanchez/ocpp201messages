@@ -3,9 +3,9 @@ package get15118evcertificate_test
 import (
 	"testing"
 
-	"github.com/aasanchez/ocpp201messages/get15118evcertificate"
-	"github.com/aasanchez/ocpp201messages/internal/testutil"
-	types "github.com/aasanchez/ocpp201types"
+	"github.com/evcorehq/ocpp201messages/get15118evcertificate"
+	"github.com/evcorehq/ocpp201messages/internal/testutil"
+	types "github.com/evcorehq/ocpp201types"
 )
 
 const (

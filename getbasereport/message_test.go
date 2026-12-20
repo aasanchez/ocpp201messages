@@ -3,9 +3,9 @@ package getbasereport_test
 import (
 	"testing"
 
-	"github.com/aasanchez/ocpp201messages/getbasereport"
-	"github.com/aasanchez/ocpp201messages/internal/testutil"
-	types "github.com/aasanchez/ocpp201types"
+	"github.com/evcorehq/ocpp201messages/getbasereport"
+	"github.com/evcorehq/ocpp201messages/internal/testutil"
+	types "github.com/evcorehq/ocpp201types"
 )
 
 const (

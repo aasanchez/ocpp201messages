@@ -5,8 +5,8 @@ package testsfuzz
 import (
 	"testing"
 
-	"github.com/aasanchez/ocpp201messages/internal/testutil/sample"
-	"github.com/aasanchez/ocpp201messages/notifycustomerinformation"
+	"github.com/evcorehq/ocpp201messages/internal/testutil/sample"
+	"github.com/evcorehq/ocpp201messages/notifycustomerinformation"
 )
 
 // FuzzNotifyCustomerInformationRequest fuzzes the rules of seqNo in

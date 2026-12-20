@@ -5,9 +5,9 @@ package testsfuzz
 import (
 	"testing"
 
-	"github.com/aasanchez/ocpp201messages/getbasereport"
-	"github.com/aasanchez/ocpp201messages/internal/testutil/sample"
-	types "github.com/aasanchez/ocpp201types"
+	"github.com/evcorehq/ocpp201messages/getbasereport"
+	"github.com/evcorehq/ocpp201messages/internal/testutil/sample"
+	types "github.com/evcorehq/ocpp201types"
 )
 
 // FuzzGetBaseReportRequest fuzzes the rules of reportBase in

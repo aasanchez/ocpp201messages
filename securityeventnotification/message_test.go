@@ -3,9 +3,9 @@ package securityeventnotification_test
 import (
 	"testing"
 
-	"github.com/aasanchez/ocpp201messages/internal/testutil"
-	"github.com/aasanchez/ocpp201messages/securityeventnotification"
-	types "github.com/aasanchez/ocpp201types"
+	"github.com/evcorehq/ocpp201messages/internal/testutil"
+	"github.com/evcorehq/ocpp201messages/securityeventnotification"
+	types "github.com/evcorehq/ocpp201types"
 )
 
 // requestAllFields returns RequestFields with every field set: optional fields

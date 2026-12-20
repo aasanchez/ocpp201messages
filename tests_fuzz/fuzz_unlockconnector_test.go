@@ -5,9 +5,9 @@ package testsfuzz
 import (
 	"testing"
 
-	"github.com/aasanchez/ocpp201messages/internal/testutil/sample"
-	"github.com/aasanchez/ocpp201messages/unlockconnector"
-	types "github.com/aasanchez/ocpp201types"
+	"github.com/evcorehq/ocpp201messages/internal/testutil/sample"
+	"github.com/evcorehq/ocpp201messages/unlockconnector"
+	types "github.com/evcorehq/ocpp201types"
 )
 
 // FuzzUnlockConnectorResponse fuzzes the rules of status in

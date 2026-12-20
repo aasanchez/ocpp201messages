@@ -3,9 +3,9 @@ package notifyevchargingneeds_test
 import (
 	"testing"
 
-	"github.com/aasanchez/ocpp201messages/internal/testutil"
-	"github.com/aasanchez/ocpp201messages/notifyevchargingneeds"
-	types "github.com/aasanchez/ocpp201types"
+	"github.com/evcorehq/ocpp201messages/internal/testutil"
+	"github.com/evcorehq/ocpp201messages/notifyevchargingneeds"
+	types "github.com/evcorehq/ocpp201types"
 )
 
 const (

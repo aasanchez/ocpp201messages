@@ -3,7 +3,7 @@ package testutil_test
 import (
 	"testing"
 
-	"github.com/aasanchez/ocpp201messages/internal/testutil"
+	"github.com/evcorehq/ocpp201messages/internal/testutil"
 )
 
 // TestClasses checks that every builder of testutil builds a valid value:

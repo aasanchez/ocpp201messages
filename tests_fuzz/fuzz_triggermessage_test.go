@@ -5,9 +5,9 @@ package testsfuzz
 import (
 	"testing"
 
-	"github.com/aasanchez/ocpp201messages/internal/testutil/sample"
-	"github.com/aasanchez/ocpp201messages/triggermessage"
-	types "github.com/aasanchez/ocpp201types"
+	"github.com/evcorehq/ocpp201messages/internal/testutil/sample"
+	"github.com/evcorehq/ocpp201messages/triggermessage"
+	types "github.com/evcorehq/ocpp201types"
 )
 
 // FuzzTriggerMessageRequest fuzzes the rules of requestedMessage in

@@ -3,8 +3,8 @@ package notifycharginglimit_test
 import (
 	"fmt"
 
-	"github.com/aasanchez/ocpp201messages/notifycharginglimit"
-	types "github.com/aasanchez/ocpp201types"
+	"github.com/evcorehq/ocpp201messages/notifycharginglimit"
+	types "github.com/evcorehq/ocpp201types"
 )
 
 // ExampleNewRequest builds a request with its required fields. Build each field

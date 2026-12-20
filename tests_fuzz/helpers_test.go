@@ -7,7 +7,7 @@ import (
 	"strings"
 	"testing"
 
-	types "github.com/aasanchez/ocpp201types"
+	types "github.com/evcorehq/ocpp201types"
 )
 
 // The fuzzers fuzz the rules that the messages add: integer ranges, the
