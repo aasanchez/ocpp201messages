@@ -17,6 +17,17 @@ section and links the pull request.
 
 ## [Unreleased]
 
+### Build System and CI
+
+- The Release workflow checks the tag signature against the GPG keys of
+  the `aasanchez` account. It read the keys of the repository owner, the
+  `evcorehq` organization, which has none, so the v1.1.0 run failed
+  ([#15](https://github.com/evcorehq/ocpp201messages/pull/15)).
+- `scripts/release.sh` uses `grep`, not `rg`, which a release machine may
+  lack. When the Release workflow has already created the GitHub release,
+  the script keeps it instead of failing
+  ([#15](https://github.com/evcorehq/ocpp201messages/pull/15)).
+
 ## [1.1.0] - 2026-12-20
 
 This release moves the module to the `evcorehq` GitHub organization. It needs
